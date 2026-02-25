@@ -1,0 +1,16 @@
+# Program to check if number is positive, negative, or zero
+# and show formatted string message
+
+# Take input from user
+number = int(input("Enter a number: "))
+
+# Check conditions
+if number > 0:
+    print(f"Your entered number {number} was positive.")
+
+elif number < 0:
+    positive_value = -number
+    print(f"Your entered number {number} was negative, however positive value of your number is {positive_value}")
+
+else:
+    print(f"Your entered number {number} was zero.")
